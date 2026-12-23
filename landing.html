@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Allura&family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap" rel="stylesheet">
+
+        <script src="script.js" defer></script>
+
+      <title>Similoluwa</title>
+      <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+         }
+         html, body{
+            width: 100%;
+            max-height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+         }
+         #page1 {
+            background-color: plum;
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: scroll;
+        }
+         #page1 .mid{
+            background-color: aliceblue;
+            align-items: center;
+            width: 92%;
+            max-width: 870px;
+            height: auto;
+            margin: 0 auto;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            border: 3px solid #B58AD9;
+            box-shadow: 0 8px 20px rgba(90, 50, 120, 0.2), 
+            0 0 0 6px #E8D5F5;
+            box-sizing: border-box;
+        }
+         #page1 .simi{
+            width: 100%;
+            height: 300px;
+            align-items: center;
+            object-fit: cover;
+            border-radius: 3px;
+        }
+         #page1 .note{
+            color: #5B278D;
+            font-family: "Allura", cursive;
+            font-weight: 700;
+            text-align: center;
+            font-size: 34px;
+            margin-top: 28px;
+        }
+         #page1 .love{
+            font-family: "Playfair Display", serif;
+            text-align: center;
+            
+        }
+        #page1 .come{
+            color: plum;
+            font-weight: bolder;
+        }
+        #page1 .main{
+         font-family: "Playfair Display", serif; 
+         text-align: center;  
+        }
+         #page1 .img{
+            width: 92%;
+            max-width: 350px;
+            margin: 40px auto;
+            padding: 10px;
+            background-color: white;
+            border: 3px solid #B58AD9;
+            border-radius: 8px;
+            box-shadow: 0 8px 20px rgba(90, 50, 120, 0.2), 
+            0 0 0 6px #E8D5F5;
+        }
+         #page1 .anu{
+            font-family: "Playfair Display", serif;
+            text-align: center;
+        }
+         #page1 .btn{
+            align-items: center;
+            background-color: #5B278D;
+            height: 36px;
+            width: 220px;
+            color: black;
+            margin-bottom: 4px;
+            border: none;
+            border-radius: 10px;
+            display: flex;
+            padding-left: 4px;
+
+        }
+         #page1 .music-btn{
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #7950A0;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+         #page1 .button{
+            margin: 25px auto;
+            justify-content: center;
+            display: flex;}
+         #page1 .icon{
+            color: #000;
+        }
+         #page1 a{
+            text-decoration: none;
+            color: #000;
+        }
+        #page2 {
+                background-image: url("240_F_768941767_GgIS7U04ZKO9Jtwf9s378J05Ya9hhVjb.jpg");
+                background-size: cover;
+                background-position: center center;
+                background-repeat: no-repeat;
+                background-attachment: scroll ;
+                display: none;
+        
+                
+            }
+            #page3,
+            #page4{
+                display: none;
+            }
+             #page2 .new{
+                animation: popIn 0.8s ease-out both;
+                font-size: 48px;
+                font-weight: bolder;
+                text-align: right;
+            }
+              @keyframes popIn{
+                0%{
+                    opacity: 0;
+                    transform: scale(0.5);
+                }
+                100%{
+                    opacity: 1;
+                    transform: scale(1);
+                }
+            }
+            
+            
+             @keyframes popIn{
+                0%{
+                    opacity: 0;
+                    transform: scale(0.7);
+                }
+                100%{
+                    opacity: 1;
+                    transform: scale(1);
+                }
+            }
+             #page2 .one{
+                background-color: rgb(146, 127, 4);
+                width: 45%;
+                max-width: 300px;
+                height: auto;
+                padding: 10px 20px;
+                margin-top: 15px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                border-radius: 20px;
+                border: 2px solid white;
+                box-shadow: 0 0 20px rgba(255, 255, 200, 0.8);
+            }
+             #page2 .two{
+                color: black;
+                width: 100%;
+                font-size: 20px;
+                font-family: "Roboto Condensed";
+            }
+             
+            #page2 .next,
+            #page3 .next{
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                color: white;
+                padding: 12px 24px;
+                border-radius: 10px;
+                margin-left: 500px;
+                margin-top: 10px;
+            }
+            #page2 .corn{
+                color: #FDCD65;
+                font-size: 18px;
+                margin-top: 8px;
+                text-align: center;
+            }
+            #page2 .born{
+                color: #B48BDE;
+                font-size: 18px;
+                margin-top: 8px;
+                text-align: center;
+            }
+            @media(max-width: 600px) {
+                body{
+                    background-attachment: scroll;
+                }
+                #page1, #page2, #page3{
+                    width: 100% !important;
+                    max-height: 100% !important;
+                    padding: 15px;
+                    box-sizing: border-box;
+                    margin: 0 !important;
+                }
+                #page2{
+                    grid-template-columns: 1fr;
+                }
+                #page2 .one{
+                    width: 100%;
+                    margin-left: 0;
+                }
+                #page1 button{
+                    display: block;
+                    margin: 20px auto;
+                    width: auto;
+                    max-width: 90%;
+                }
+            }
+            #page3 {
+                background-color: plum;
+                background-size: cover;
+                padding-top: 30px;
+            }
+            #page3 .four{
+                background-color: #FDCD65;
+                width: 100% !important;
+                flex-direction: column !important;
+                align-items: center;
+                padding: 15px !important;
+                height: auto !important;
+                display: flex;
+                text-align: center;
+                border-radius: 8px;
+                
+            }
+            #page3 .five{
+                width: 100% !important;
+                height: 280px !important;
+                object-fit: cover;
+                display: block; 
+                border-radius: 8px;               
+            }
+            #page3 .memory{
+                
+                display: grid !important;
+                margin: 0 auto;
+                grid-template-columns: 1fr 1fr !important;
+                gap: 30px;
+                max-width: 900px;
+            }
+            #page3 .six{
+                font-family: "Playfair Display";
+                margin: 12px 0 0 0 !important;
+                font-size: 18px;
+                color: #333;
+                width: 100%;
+            }
+            #page3 .four-full img{
+                height: auto !important;
+                max-height: 320px;
+                object-fit: contain !important;
+                background-color: #FDCD65;
+                border-radius: 8px;
+            }
+            #page3 .four-full {
+                background-color: #FDCD65;
+                padding: 10px 10px;
+                text-align: center;border-radius: 8px;
+
+            }
+            #page3 .aria{
+                font-family: "Sacramento";
+                text-align: center;
+                font-size: 32px;
+                margin-top: 28px;
+            }
+            #page3 .ebub{
+                font-family: "Playfair display";
+                text-align: center;
+                font-size: 18px;
+            }
+            #page3 .arla,
+            #page3 .arba{
+                font-family: "Cormorant Garamond";
+                margin-left: 10px;
+                font-size: 22px;
+                margin-top: 30px;
+                margin-bottom: 30px;
+            }
+            #page4{
+                background-color: plum;
+                color: #51456d;
+                margin: 0;
+                background-size: cover;
+                
+            }
+            #page4 .love-page{
+                min-height: 100vh;
+                padding: 50px 25px;
+            }
+            #page4 .heading{
+                text-align: center;
+                margin-bottom: 45px;
+            }
+            #page4 .heading h1{
+                font-size: 38px;
+                margin-bottom: 15px;
+            }
+            #page4 .heading p{
+                font-size: 17px;
+                margin-bottom: 8px;
+            }
+            #page4 .contain{
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+                gap: 25px;
+                max-width: 850px;
+                margin: 0 auto;
+                justify-items: center;
+            }
+            #page4 .envelope{
+                position: relative;
+                width: 130px;
+                height: 105px;
+                background-color: #FFF9EC;
+                border: 2px solid #E8A9B9;
+                border-radius: 10px;
+                cursor: pointer;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                transition: transform 0.3s ease, 
+                            box-shadow 0.3s ease;
+            }
+            #page4 .envelope::before{
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 55%;
+                background-color: #F4C4D0;
+                clip-path: polygon(0 0, 100% 0, 50% 100%);
+            }
+            #page4 .heart{
+                position: relative;
+                z-index: 2;
+                color: #D76F91;
+                font-size: 32px;
+            }
+            #page4 .number{
+                position: relative;
+                z-index: 2;
+                font-size: 12px;
+                margin-top: 5px;
+                color: #51456d;
+            }
+            #page4 .envelope:hover{
+                transform: translateY(-8px) rotate(-3deg);
+                box-shadow: 0 8px 18px rgba(81, 69, 109, 0.18);
+            }
+            #page4 .envelope:focus-visible{
+                outline: 3px solid #51456d;
+                outline-offset: 5px;
+            }
+            #page4 .modal{
+                position: fixed;
+                inset: 0;
+                background-color: rgba(48, 39, 65, 0.65);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+                z-index: 100;
+            }
+            #page4 .message-card{
+                position: relative;
+                background-color: #FFF9EC;
+                width: 100%;
+                max-width: 450px;
+                padding: 45px 30px;
+                border-radius: 20px;
+                text-align: center;
+                box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            }
+            #page4 .modal[hidden]{
+                display: none;
+            }
+            #page4 .message-label{
+                color: #D76F91;
+                margin-bottom: 15px;
+            }
+            #page4 .message-card h2{
+                margin-bottom: 20px;
+            }
+            #page4 .message-card p{
+                line-height: 1.8;
+            }
+            #page4 .close-button{
+                position: absolute;
+                top: 12px;
+                right: 18px;
+                border: none;
+                background: none;
+                font-size: 28px;
+                cursor: pointer;
+                color: #51456d;
+
+            }
+
+
+        
+      </style>
+    </head>
+    <body>
+        <div id="page1">
+             <div class="mid">
+                 <p class="note">
+                     SIMILOLUWA
+                 </p>
+                 <p class="love">
+                      You meet some people once and all of a sudden, everything 
+                      you've ever done feels short of standard. Simi is one of those 
+                     people. <span class="come">
+                     Too remarkable for anything ordinary!
+                      </span>
+                 </p>
+                 <p class="main">
+                     Having a birthday on New Year's must always feel like hiding
+                     under its shadow somehow. But today, we're celebrating not 
+                      because 2027 is starting but because 19 years ago, God decided 
+                      to bless the earth with one of His best creation.
+                 </p>
+                 <div class="img">
+                     <img class="simi" 
+                          src="3cfb1ddb47a413532fd38811cfb50ef9.png">
+                 </div>
+                 <p class="anu">
+                      Happy Birthday, love. Click the button below to continue 
+                      this digital birthday. 
+                 </p>
+              </div>
+              <audio id="birthdayMusic" loop>
+                  <source src="Anendlessocean-Lmly-(CeeNaija.com).mp3" 
+                      type="audio/mpeg">
+              </audio>
+              <div class="button">
+                  <button class="btn">
+                     <a href="#" onclick="showPage(2); return false">
+                          Begin your birthday experience 
+                           <span class="icon">&#9825;</span>
+                     </a>
+                  </button>
+              </div>
+              <button id="musicBtn" class="music-btn">
+                   &#9835; Play Music
+              </button>
+              </div>
+          <div id="page2">
+             <p class="new">
+                  10 reasons why I love Simi
+             </p>
+             <div class="card">
+                 <div class="one">
+                     <p class="two">
+                         Simi is really selfless and she has no idea just how 
+                         much she is. 
+                      </p>
+                 </div>
+                 <div class="one">
+                     <p class="two">
+                         Simi understands that not every emotion is meant 
+                          to be conveyed with words and she has learnt to 
+                          read people. 
+                     </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                           Whatever sort of intelligence exists, Simi is versed 
+                          in that area. And if she's not, she's ready to learn. 
+                          Sapiophile that I am, I can't help but love her. 
+                      </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                          Most people do not know when to be "unapologetically 
+                          themselves" and when to be considerate of others. 
+                          Trust that Simi knows the difference. 
+                      </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                          I am a big lover of art and I can say anywhere that Simi 
+                        has great taste. Music? Books? You name it. 
+                     </p>
+                 </div>
+                 <div class="one">
+                     <p class="two">
+                          Honourable Mention? She's an awesome hugger. Of course, 
+                          she has my heart. 
+                     </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                          God, I love her mind! Sometimes, I wish I could read 
+                          minds. Not so I can intrude on her thoughts or anything. 
+                          I just want to see how she thinks directly. 
+                      </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                           She makes me a better person. To 
+                           expatiate, I'd need an entire essay. 
+
+                      </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                         My worst kind of people are the ones who 
+                         are funny only when they're making fun of 
+                         someone else. Simi is funny and she doesn't 
+                         have to be mean to be funny.
+                      </p>
+                 </div>
+                 <div class="one">
+                      <p class="two">
+                          I love you
+                      </p>
+                 </div>
+             </div>
+             <p class="corn">
+                I love you Simi. So much. So in case you're wondering why 
+                there's just ten reasons here, it is not a total of all 
+                the reasons why I love you. 
+             </p>
+             <p class="born">
+                Sometimes all putting a value does is putting a limit. 
+                
+             </p>
+             <button class="next">
+                <a href="#" onclick="showPage(3); return false">
+                    Memories of the past year...
+                </a> 
+             </button>
+         </div>
+         <div id="page3">
+            <p class="arla">
+                A picture, they say, is worth a thousand words. This 
+                section is dedicated to the million and one words we 
+                have to say to you.  
+            </p>
+            <p class="arba">
+                These pictures are proof that living with you makes life 
+                more interesting. Thank you for these beautiful memories.
+            </p>
+            <div class="memory">
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20261025-WA0009.jpg">
+                    <p class="six">
+                        Beautiful Simi 
+                    </p>
+                </div>
+                <div class="four">
+                   <img class="five" 
+                   src="IMG-20260722-WA0004.jpg">
+                   <p class="six">
+                    Preclinical picnic '26
+                   </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20260722-WA0003.jpg">
+                    <img class="five" 
+                    src="IMG-20260722-WA0005.jpg">
+                    <p class="six">
+                        More pictures from the same picnic
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20260630-WA0018.jpg">
+                    <p class="six">
+                        Set 8's Induction...
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20260228-WA0014.jpg">
+                    <img class="five" 
+                    src="IMG-20260228-WA0019.jpg">
+                    <p class="six">
+                        Set 15's welcome service
+                    </p>
+                    <p class="six">
+                        See as Ayo and Simi de craze...
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20261007-WA0118(1).jpg">
+                    <p class="six">
+                        Ahhh! My whole heart in one picture!
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20261024-WA0038.jpg">
+                    <p class="six">
+                        Should be illegal to look this good 
+                        while at home btw. Look chopped like Precious..
+                        Category? Teeth!!
+                    </p>
+
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="Snapchat-614294822.jpg">
+                    <p class="six">
+                        Funny how we barely have pictures together. 
+                        We've got to do better Simi. 
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="Snapchat-602416866.jpg">
+                    <p class="six">
+                        LIfe is cinematic with Simi
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="Snapchat-610578839.jpg">
+                    <p class="six">
+                        No, no, no. I must buy the world for this girl!
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20261223-WA0023.jpg">
+                    <p class="six">
+                        Perhaps fra? &#128557;
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20261223-WA0026.jpg">
+                    <p class="six">
+                        Cuties &#x1F979;
+                    </p>
+                </div>
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20261223-WA0027.jpg">
+                    <p class="six">
+                        Style your day pink @ UAMSA. My girls ate down
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20261223-WA0029.jpg">
+                    <p class="six">
+                        POV: College is after your whole life and your 
+                        friend is aiding College to take it faster
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five"
+                    src="IMG-20261223-WA0021.jpg">
+                    <img class="five" 
+                    src="IMG-20261223-WA0022.jpg">
+                    <p class="six">
+                        Have you seen a fine girl today?
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20261223-WA0018.jpg">
+                    <img class="five" 
+                    src="IMG-20261223-WA0019.jpg">
+                    <p class="six">
+                        Oya let me help you. Let me bless your eyes with 
+                        this beauty. 
+                    </p>
+                </div>
+                
+                <div class="four-full">
+                    <img class="five" 
+                    src="IMG-20261223-WA0015.jpg">
+                    <p class="six">
+                        #Simiunfiltered
+                    </p>
+                </div>
+                <div class="four-full">
+                  <img class="five" 
+                  src="IMG-20261223-WA0011.jpg">
+                  <p class="six">
+                    What would Simi have done without Iya Temitope?
+                  </p>
+                </div>
+                <div class="four">
+                    <video controls width="100%">
+                        <source src="VID-20261223-WA0030.mp4" 
+                        type="video/mp4">
+                    </video>
+                    <p class="six">
+                        Precious and Simi deserve their own reality show 
+                        tbh
+                    </p>
+                </div>
+                <div class="four">
+                    <img class="five" 
+                    src="IMG-20261223-WA0013.jpg">
+                    <img class="five" 
+                    src="IMG-20261223-WA0016.jpg">
+                    <p class="six">
+                        Byeeeeeeeeee! Wishing for more memories 
+                        with you in this coming year.
+                    </p>
+                </div>
+            </div>
+            <p class="aria">
+                Now it's time for your love notes. 
+            </p>
+            <p class="ebub">
+                19 messages from 19 people who appreciate you... 
+                Let's see what they have to say
+            </p>
+            <button class="next">
+                <a href="#" onclick="showPage(4); return false">
+                    Next
+                </a>
+            </button>
+         </div>
+         <div id="page4">
+            <main class="love-page">
+                <header class="heading">
+                    <h1>Lots of love confined in a little website 
+                        for you 
+                    </h1>
+                    <p>
+                        For all your 19 years, here's 19 little 
+                        envelopes. 
+                    </p>
+                    <p>
+                        Click an envelope to discover what's inside.
+                    </p>
+                </header>
+                <section class="contain" id="envelopeGrid">
+                  <button class="envelope">
+                    <span class="heart">
+                        &#10084;
+                    </span>
+                    <span class="number">
+                        Note 1
+                    </span>
+                  </button>  
+                </section>
+            </main>
+            <div class="modal" id="messageModal" hidden>
+                <div class="message-card">
+                    <button class="close-button" id="closeModal">
+                        &times;
+                    </button>
+                    <p class="message-label">
+                        A special note for you
+                    </p>
+                    <h2 id="senderName">
+                        From someone who thinks you're special
+                    </h2>
+                    <p id="messageContent"></p>
+                </div>
+            </div>
+         </div>
+    </body>
+</html>
